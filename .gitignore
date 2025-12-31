@@ -1,0 +1,21 @@
+# Virtual Environment (Sabse Important - Isay upload nahi karna)
+venv/
+/venv
+env/
+
+# Environment Variables (API Keys chupane ke liye)
+.env
+
+# Database & Temporary Files
+tmp/
+lancedb/
+
+# Python Cache (Faltu files)
+__pycache__/
+*.pyc
+
+# Streamlit Secrets (Agar future mein use karein)
+.streamlit/secrets.toml
+
+# System Files
+.DS_Store

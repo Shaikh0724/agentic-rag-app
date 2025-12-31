@@ -1,0 +1,8 @@
+streamlit
+agno
+lancedb
+openai
+python-dotenv
+tantivy
+trafilatura
+sqlalchemy
